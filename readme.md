@@ -69,30 +69,34 @@
 
 ## Job Career
 
-## 2025/05 -  : Axelspace Corporation - Software Engineer
+## 2025/05 - Present : Axelspace Corporation - Satellite Operation Unit Leader
 
 ### Summary
 
-- Working as a software engineer in Satellite System Automation Group, forcusing on the development of satellite operation systems.
-- Primarily responsible for developing monitoring systems for both satellites and ground stations, as well as automating command delivery.
-- Handling the planning and execution of commands for satellite constellations.
+- Work as a Software Engineer and Unit Leader in the Satellite Operation Unit, focusing on the development and automation of satellite operations systems.
+- Primarily responsible for leading the operation unit, monitoring the satellites and ground stations, as well as automating command delivery pipelines.
+- Oversee mission planning, scheduling, and command execution across multi-satellite constellations.
 
-### Responsibilities since 2025/12 -  
+### Responsibilities since 2026/06 - Present
 
-- Leading mission planning and scheduling within the Satellite System Automation Group.
-- Optimizing operational workflows to ensure the efficient management of satellite constellations.
+- Lead mission planning and scheduling operations within the Satellite Operation Unit.
+- Optimize operational workflows to ensure reliable, scalable management of satellite constellations.
+- Investigate and resolve on-orbit satellite anomalies through root-cause analysis, software bug fixes, and system enhancements.
+- Manage a four-person multinational team in English, overseeing onboarding and training, task assignment, escalation handling, and performance evaluations. 
 
-### Responsibilities between 2025/05 - 2025/11
+### Responsibilities between 2025/05 - 2026/05
 
-- Developed core features for the satellite operation system in the Satellite System Automation Group.
-- Contributed to the automation of ground station monitoring and commanding processes.
+- Developed core features for the satellite operation system within the Satellite System Automation Group.
+- Automated ground station monitoring and command delivery processes, reducing operational overhead.
+- Conducted routine satellite operations, including in-orbit verifications and technical experiments, to support future multi-satellite constellation operations.
+- Established the Satellite Operation Unit from scratch, including authoring operations manuals, building the onboarding framework, and defining job descriptions.
 
 ### 2022/02 - 2025/04: Future Architect - IT Consultant
 
 #### Summary
 
-- Working as a SRE/DevOps engineer in products recommendation platform team of retail company.
-- Mainly, developing the infrastructure on Google Cloud.
+- Worked as a SRE/DevOps engineer in products recommendation platform team of retail company.
+- Mainly, developed the infrastructure on Google Cloud.
 - Data security, cost reduction, and network are also my responsibility.
 
 #### Responsibilities between 2022/05 - 2025/04
