@@ -13,8 +13,6 @@
     - [Qiita](https://qiita.com/bigface00)
     - [Future Tech Blog](https://future-architect.github.io/authors/%E5%B2%B8%E4%B8%8B%E5%84%AA%E4%BB%8B/)
     - [Axelspace Tech blog](https://zenn.dev/enamin)
-- X: 
-  - [@bigface0202](https://twitter.com/bigface0202)
 - LinkedIn
   - [Yusuke Enami(Kishishita)](https://www.linkedin.com/in/yusuke-enami-56197b181/)
 
@@ -36,13 +34,10 @@
 - Raspberry Pi
 - Apache Airflow
 
-### Others
-- Agile
-
 ## Language
 
 - Japanese
-  - First language
+  - Native
 - English
   - Buisiness middle
   - TOEIC: 830
@@ -51,21 +46,6 @@
     - Listening: 6.5
     - Writing: 6.5
     - Speaking: 5.0
-
-## Personality
-
-- My Motto
-  - There's no better way to learn than experiencing it yourself.
-- Competitive
-- Hard Worker
-
-## Hobby
-
-- Workout
-- Car
-- Movie/Drama
-- Mahjong
-- Video Game
 
 ## Job Career
 
@@ -224,3 +204,19 @@
 - Programming Language/Framework
   - Python3
   - Pytorch
+
+### Others
+
+## Personality
+
+- My Motto
+  - There's no better way to learn than experiencing it yourself.
+- Competitive
+- Hard Work
+
+## Hobby
+
+- Weight lifting
+- Car
+- Mahjong
+- Video Game
